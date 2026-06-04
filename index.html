@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2026英文遊好玩雪梨遊學團 Me Time參考</title>
+    <meta
+      name="description"
+      content="以 Oaks Sydney Goldsbrough Suites 為起點，整理 2026 英文遊好玩雪梨遊學團家長 me time 可用的附近超市與雪梨市區 2-3 小時景點。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="回到頁首">
+          <span class="brand-mark">SYD</span>
+          <span>
+            <strong>家長 Me Time 地圖</strong>
+            <small>Oaks Goldsbrough 出發</small>
+          </span>
+        </a>
+        <nav class="top-nav" aria-label="主要導覽">
+          <a href="#groceries">附近超市</a>
+          <a href="#spots">2-3 小時景點</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="intro-section" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">英文遊好玩 | 家長自由時間</p>
+          <h1 id="page-title">
+            <span class="title-line title-year">2026 英文遊好玩</span>
+            <span class="title-line">雪梨遊學團</span>
+            <span class="title-line title-tail">Me Time 參考</span>
+          </h1>
+          <p class="lead">
+            以 <strong>Oaks Sydney Goldsbrough Suites</strong> 為起點，整理步行可達採買點，以及市區內適合 2-3
+            小時完成的散步、展館、購物與海港景點。
+          </p>
+          <div class="intro-tags" aria-label="頁首重點">
+            <span>住宿周邊採買</span>
+            <span>2-3 小時景點</span>
+            <span>Google Maps 導航</span>
+          </div>
+          <div class="hero-actions" aria-label="快速操作">
+            <a
+              class="button primary"
+              href="https://www.google.com/maps/search/?api=1&query=Oaks%20Sydney%20Goldsbrough%20Suites%20243%20Pyrmont%20St%20Darling%20Harbour%20NSW%202009"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              飯店 Google Maps
+            </a>
+            <a class="button ghost" href="#groceries">
+              <i data-lucide="shopping-basket" aria-hidden="true"></i>
+              先看採買
+            </a>
+          </div>
+        </div>
+
+        <aside class="hotel-panel" aria-label="住宿點資訊">
+          <div class="hotel-card">
+            <div>
+              <span class="mini-label">住宿點</span>
+              <h2>Oaks Sydney Goldsbrough Suites</h2>
+              <p>243 Pyrmont St, Darling Harbour NSW 2009, Australia</p>
+            </div>
+            <div class="hotel-facts">
+              <span><i data-lucide="footprints" aria-hidden="true"></i> Darling Harbour / ICC 旁</span>
+              <span><i data-lucide="train-front" aria-hidden="true"></i> 近 Convention Centre 輕軌</span>
+            </div>
+          </div>
+          <iframe
+            class="map-frame"
+            title="Oaks Sydney Goldsbrough Suites 周邊地圖"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Oaks%20Sydney%20Goldsbrough%20Suites%20243%20Pyrmont%20St%20Darling%20Harbour%20NSW%202009&output=embed"
+          ></iframe>
+        </aside>
+      </section>
+
+      <section id="groceries" class="content-section" aria-labelledby="groceries-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Near the accommodation</p>
+            <h2 id="groceries-title">住宿點附近超市</h2>
+          </div>
+          <p>步行時間為估算，出發前請以 Google Maps 當天路線與店家營業時間為準。</p>
+        </div>
+        <div class="cards grocery-cards" id="groceryCards"></div>
+      </section>
+
+      <section id="spots" class="content-section muted" aria-labelledby="spots-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">2-3 hour city ideas</p>
+            <h2 id="spots-title">雪梨市區 Me Time 景點</h2>
+          </div>
+          <p>每個點都適合用 2-3 小時完成，留一點回程緩衝比較舒服。</p>
+        </div>
+
+        <div class="filter-bar" aria-label="景點篩選">
+          <button class="filter-button active" type="button" data-filter="all">
+            <i data-lucide="sparkles" aria-hidden="true"></i>
+            全部
+          </button>
+          <button class="filter-button" type="button" data-filter="walk">
+            <i data-lucide="footprints" aria-hidden="true"></i>
+            散步
+          </button>
+          <button class="filter-button" type="button" data-filter="free">
+            <i data-lucide="badge-dollar-sign" aria-hidden="true"></i>
+            免費優先
+          </button>
+          <button class="filter-button" type="button" data-filter="rain">
+            <i data-lucide="cloud-rain" aria-hidden="true"></i>
+            雨天
+          </button>
+          <button class="filter-button" type="button" data-filter="culture">
+            <i data-lucide="landmark" aria-hidden="true"></i>
+            藝文歷史
+          </button>
+        </div>
+
+        <div class="cards spot-cards" id="spotCards"></div>
+      </section>
+
+      <section class="note-section" aria-label="提醒事項">
+        <div>
+          <i data-lucide="info" aria-hidden="true"></i>
+        </div>
+        <p>
+          小提醒：澳洲店家營業時間在公眾假期、活動日、天候或臨時公告時可能調整；本頁適合作為家長行前與當日快速參考，實際導航與開放狀態請以 Google Maps
+          與各店家官網為準。資料整理日期：2026/06/04。
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-meta">
+        <p>最新更新日期：2026/06/04</p>
+      </div>
+      <p class="designer-credit">Designed by Bing</p>
+    </footer>
+  </body>
+</html>
